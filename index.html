@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio académico de la materia Organización y Arquitectura de Computadoras en la UTP, elaborado por Kevin Fuentes, Ruben Rodriguez y Thomas Plumley.">
+    <title>Portafolio - Organización y Arquitectura de Computadoras</title>
+    <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dark-theme">
+    <!-- Background circuit grid animation effect -->
+    <div class="bg-grid"></div>
+    <div class="bg-glow"></div>
+
+    <!-- Sidebar Navigation -->
+    <nav class="sidebar">
+        <div class="sidebar-brand">
+            <span class="brand-tech">OAC</span>
+            <span class="brand-sub">Portafolio</span>
+        </div>
+        <div class="sidebar-links">
+            <a href="#inicio" class="nav-item active">
+                <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                Inicio
+            </a>
+            <a href="#noticias_talleres" class="nav-item">
+                <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 20H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v1m2 13a2 2 0 0 1-2-2V7m2 13a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2m-4-3H9M7 8h6M7 12h6M7 16h4"/></svg>
+                Noticias y Talleres
+            </a>
+            <a href="#laboratorios" class="nav-item">
+                <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
+                Laboratorios
+            </a>
+            <a href="#proyectos" class="nav-item">
+                <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+                Proyectos
+            </a>
+            <a href="#parciales" class="nav-item">
+                <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Parciales
+            </a>
+            <a href="#jic" class="nav-item">
+                <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M4 19.5A2.5 2.5 0 0 0 6.5 22H20M4 19.5L4 4.5A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5z"/></svg>
+                JIC
+            </a>
+        </div>
+        <div class="sidebar-footer">
+            <button id="theme-toggle" class="theme-btn" title="Cambiar Tema">
+                <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+                <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                <span>Alternar Tema</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Header -->
+    <header class="mobile-header">
+        <div class="mobile-brand">OAC Portafolio</div>
+        <button id="mobile-menu-btn" class="hamburger-btn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+
+        <!-- HERO SECTION (INICIO) -->
+        <section id="inicio" class="hero-section active-section">
+            <div class="hero-container">
+                <div class="hero-tag">Universidad Tecnológica de Panamá</div>
+                <h1 class="hero-title">Portafolio de Organización y Arquitectura de Computadoras</h1>
+                <div class="hero-authors">
+                    <p class="author-label">Elaborado por:</p>
+                    <div class="authors-list">
+                        <span class="author-tag">Kevin Fuentes</span>
+                        <span class="author-tag">Ruben Rodriguez</span>
+                        <span class="author-tag">Thomas Plumley</span>
+                    </div>
+                </div>
+                <div class="hero-cta">
+                    <a href="#noticias_talleres" class="btn btn-primary">
+                        Ver Portafolio
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 1: NOTICIAS Y TALLERES -->
+        <section id="noticias_talleres" class="portfolio-section">
+            <div class="section-header">
+                <h2 class="section-title">Noticias y Talleres</h2>
+                <p class="section-desc">Artículos de actualidad sobre tecnología, resúmenes de noticias y actividades de taller realizadas en clase.</p>
+            </div>
+            
+            <div class="files-grid">
+                <!-- NOTICIA 1 Ruben.pdf -->
+                <div class="file-card" data-type="pdf" data-path="noticias_Talleres/NOTICIA 1 Ruben.pdf">
+                    <div class="file-icon pdf">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                    </div>
+                    <div class="file-info">
+                        <h3 class="file-name" title="NOTICIA 1 Ruben.pdf">NOTICIA 1 Ruben.pdf</h3>
+                        <span class="file-meta">Documento PDF • 1.2 MB</span>
+                    </div>
+                    <div class="file-actions">
+                        <button class="btn-action preview-btn">Previsualizar</button>
+                        <a href="noticias_Talleres/NOTICIA 1 Ruben.pdf" download class="btn-action download-btn" title="Descargar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Noticia #1 OAC Thomas.pdf -->
+                <div class="file-card" data-type="pdf" data-path="noticias_Talleres/Noticia #1 OAC Thomas.pdf">
+                    <div class="file-icon pdf">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                    </div>
+                    <div class="file-info">
+                        <h3 class="file-name" title="Noticia #1 OAC Thomas.pdf">Noticia #1 OAC Thomas.pdf</h3>
+                        <span class="file-meta">Documento PDF • 7.6 MB</span>
+                    </div>
+                    <div class="file-actions">
+                        <button class="btn-action preview-btn">Previsualizar</button>
+                        <a href="noticias_Talleres/Noticia #1 OAC Thomas.pdf" download class="btn-action download-btn" title="Descargar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Noticia #2 OAC thomas.pdf -->
+                <div class="file-card" data-type="pdf" data-path="noticias_Talleres/Noticia #2 OAC thomas.pdf">
+                    <div class="file-icon pdf">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                    </div>
+                    <div class="file-info">
+                        <h3 class="file-name" title="Noticia #2 OAC thomas.pdf">Noticia #2 OAC thomas.pdf</h3>
+                        <span class="file-meta">Documento PDF • 25.7 MB</span>
+                    </div>
+                    <div class="file-actions">
+                        <button class="btn-action preview-btn">Previsualizar</button>
+                        <a href="noticias_Talleres/Noticia #2 OAC thomas.pdf" download class="btn-action download-btn" title="Descargar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- NOTICIA 2 Ruben.pptx -->
+                <div class="file-card" data-type="powerpoint" data-path="noticias_Talleres/NOTICIA 2 Ruben.pptx">
+                    <div class="file-icon ppt">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="M12 18v-6h2a2 2 0 0 0 0-4h-4v10Z"/></svg>
+                    </div>
+                    <div class="file-info">
+                        <h3 class="file-name" title="NOTICIA 2 Ruben.pptx">NOTICIA 2 Ruben.pptx</h3>
+                        <span class="file-meta">Presentación PowerPoint • 5.5 MB</span>
+                    </div>
+                    <div class="file-actions">
+                        <button class="btn-action preview-btn text-muted" disabled title="No disponible para previsualizar">No Disp.</button>
+                        <a href="noticias_Talleres/NOTICIA 2 Ruben.pptx" download class="btn-action download-btn" title="Descargar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- noticia 1 Nvidia.pptx -->
+                <div class="file-card" data-type="powerpoint" data-path="noticias_Talleres/noticia 1 Nvidia.pptx">
+                    <div class="file-icon ppt">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="M12 18v-6h2a2 2 0 0 0 0-4h-4v10Z"/></svg>
+                    </div>
+                    <div class="file-info">
+                        <h3 class="file-name" title="noticia 1 Nvidia.pptx">noticia 1 Nvidia.pptx</h3>
+                        <span class="file-meta">Presentación PowerPoint • 623 KB</span>
+                    </div>
+                    <div class="file-actions">
+                        <button class="btn-action preview-btn text-muted" disabled title="No disponible para previsualizar">No Disp.</button>
+                        <a href="noticias_Talleres/noticia 1 Nvidia.pptx" download class="btn-action download-btn" title="Descargar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- tarea en clase 1.docx -->
+                <div class="file-card" data-type="word" data-path="noticias_Talleres/tarea en clase 1.docx">
+                    <div class="file-icon word">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="M8 10h2l1 4 1-4h2L12 18h-2Z"/></svg>
+                    </div>
+                    <div class="file-info">
+                        <h3 class="file-name" title="tarea en clase 1.docx">tarea en clase 1.docx</h3>
+                        <span class="file-meta">Documento Word • 33.9 KB</span>
+                    </div>
+                    <div class="file-actions">
+                        <button class="btn-action preview-btn text-muted" disabled title="No disponible para previsualizar">No Disp.</button>
+                        <a href="noticias_Talleres/tarea en clase 1.docx" download class="btn-action download-btn" title="Descargar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: LABORATORIOS -->
+        <section id="laboratorios" class="portfolio-section">
+            <div class="section-header">
+                <h2 class="section-title">Laboratorios</h2>
+                <p class="section-desc">Reportes de prácticas experimentales de laboratorio. Contiene esquemáticos, comparaciones de arquitectura y proyectos ESP32.</p>
+            </div>
+            
+            <div class="files-grid">
+                <!-- LAB1_esquematico visual de mi pc.pdf -->
+                <div class="file-card" data-type="pdf" data-path="Laboratorios/LAB1_esquematico visual de mi pc.pdf">
+                    <div class="file-icon pdf">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                    </div>
+                    <div class="file-info">
+                        <h3 class="file-name" title="LAB1_esquematico visual de mi pc.pdf">LAB1_esquematico visual de mi pc.pdf</h3>
+                        <span class="file-meta">Documento PDF • 164.9 KB</span>
+                    </div>
+                    <div class="file-actions">
+                        <button class="btn-action preview-btn">Previsualizar</button>
+                        <a href="Laboratorios/LAB1_esquematico visual de mi pc.pdf" download class="btn-action download-btn" title="Descargar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Lab4 Sensores Analogicos y Digitales ESP32.pdf -->
+                <div class="file-card" data-type="pdf" data-path="Laboratorios/Lab4 Sensores Analogicos y Digitales ESP32.pdf">
+                    <div class="file-icon pdf">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                    </div>
+                    <div class="file-info">
+                        <h3 class="file-name" title="Lab4 Sensores Analogicos y Digitales ESP32.pdf">Lab4 Sensores Analogicos y Digitales ESP32.pdf</h3>
+                        <span class="file-meta">Documento PDF • 416.5 KB</span>
+                    </div>
+                    <div class="file-actions">
+                        <button class="btn-action preview-btn">Previsualizar</button>
+                        <a href="Laboratorios/Lab4 Sensores Analogicos y Digitales ESP32.pdf" download class="btn-action download-btn" title="Descargar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Lab4_Sensores_Analogicos_y_Digitales_ESP32.pdf -->
+                <div class="file-card" data-type="pdf" data-path="Laboratorios/Lab4_Sensores_Analogicos_y_Digitales_ESP32.pdf">
+                    <div class="file-icon pdf">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                    </div>
+                    <div class="file-info">
+                        <h3 class="file-name" title="Lab4_Sensores_Analogicos_y_Digitales_ESP32.pdf">Lab4_Sensores_Analogicos_y_Digitales_ESP32.pdf</h3>
+                        <span class="file-meta">Documento PDF • 343.6 KB</span>
+                    </div>
+                    <div class="file-actions">
+                        <button class="btn-action preview-btn">Previsualizar</button>
+                        <a href="Laboratorios/Lab4_Sensores_Analogicos_y_Digitales_ESP32.pdf" download class="btn-action download-btn" title="Descargar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Lab6_DataCenter.pdf -->
+                <div class="file-card" data-type="pdf" data-path="Laboratorios/Lab6_DataCenter.pdf">
+                    <div class="file-icon pdf">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                    </div>
+                    <div class="file-info">
+                        <h3 class="file-name" title="Lab6_DataCenter.pdf">Lab6_DataCenter.pdf</h3>
+                        <span class="file-meta">Documento PDF • 800 KB</span>
+                    </div>
+                    <div class="file-actions">
+                        <button class="btn-action preview-btn">Previsualizar</button>
+                        <a href="Laboratorios/Lab6_DataCenter.pdf" download class="btn-action download-btn" title="Descargar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- LAB3 esp 32.docx -->
+                <div class="file-card" data-type="word" data-path="Laboratorios/LAB3 esp 32.docx">
+                    <div class="file-icon word">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="M8 10h2l1 4 1-4h2L12 18h-2Z"/></svg>
+                    </div>
+                    <div class="file-info">
+                        <h3 class="file-name" title="LAB3 esp 32.docx">LAB3 esp 32.docx</h3>
+                        <span class="file-meta">Documento Word • 26.6 KB</span>
+                    </div>
+                    <div class="file-actions">
+                        <button class="btn-action preview-btn text-muted" disabled title="No disponible para previsualizar">No Disp.</button>
+                        <a href="Laboratorios/LAB3 esp 32.docx" download class="btn-action download-btn" title="Descargar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Lab2_Comparación de arquitecturas actuales.docx -->
+                <div class="file-card" data-type="word" data-path="Laboratorios/Lab2_Comparación de arquitecturas actuales.docx">
+                    <div class="file-icon word">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="M8 10h2l1 4 1-4h2L12 18h-2Z"/></svg>
+                    </div>
+                    <div class="file-info">
+                        <h3 class="file-name" title="Lab2_Comparación de arquitecturas actuales.docx">Lab2_Comparación de arquitecturas actuales.docx</h3>
+                        <span class="file-meta">Documento Word • 18.7 KB</span>
+                    </div>
+                    <div class="file-actions">
+                        <button class="btn-action preview-btn text-muted" disabled title="No disponible para previsualizar">No Disp.</button>
+                        <a href="Laboratorios/Lab2_Comparación de arquitecturas actuales.docx" download class="btn-action download-btn" title="Descargar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: PROYECTOS -->
+        <section id="proyectos" class="portfolio-section">
+            <div class="section-header">
+                <h2 class="section-title">Proyectos</h2>
+                <p class="section-desc">Documentación técnica, reportes finales y materiales interactivos como videos explicativos sobre componentes de hardware.</p>
+            </div>
+            
+            <div class="files-grid">
+                <!-- Documentación OAC - Kevin, Ruben, Thomas.pdf -->
+                <div class="file-card" data-type="pdf" data-path="Proyectos/Documentación OAC - Kevin, Ruben, Thomas.pdf">
+                    <div class="file-icon pdf">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                    </div>
+                    <div class="file-info">
+                        <h3 class="file-name" title="Documentación OAC - Kevin, Ruben, Thomas.pdf">Documentación OAC - Kevin, Ruben, Thomas.pdf</h3>
+                        <span class="file-meta">Documento PDF • 556.3 KB</span>
+                    </div>
+                    <div class="file-actions">
+                        <button class="btn-action preview-btn">Previsualizar</button>
+                        <a href="Proyectos/Documentación OAC - Kevin, Ruben, Thomas.pdf" download class="btn-action download-btn" title="Descargar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Proyecto Final OAC.pdf -->
+                <div class="file-card" data-type="pdf" data-path="Proyectos/Proyecto Final OAC.pdf">
+                    <div class="file-icon pdf">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                    </div>
+                    <div class="file-info">
+                        <h3 class="file-name" title="Proyecto Final OAC.pdf">Proyecto Final OAC.pdf</h3>
+                        <span class="file-meta">Documento PDF • 26.6 MB</span>
+                    </div>
+                    <div class="file-actions">
+                        <button class="btn-action preview-btn">Previsualizar</button>
+                        <a href="Proyectos/Proyecto Final OAC.pdf" download class="btn-action download-btn" title="Descargar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Proyecto1 video de componentes de una pc.mp4 -->
+                <div class="file-card" data-type="video" data-path="Proyectos/Proyecto1 video de componentes de una pc.mp4">
+                    <div class="file-icon video">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
+                    </div>
+                    <div class="file-info">
+                        <h3 class="file-name" title="Proyecto1 video de componentes de una pc.mp4">Proyecto1 video de componentes de una pc.mp4</h3>
+                        <span class="file-meta">Archivo de Video MP4 • 43.6 MB</span>
+                    </div>
+                    <div class="file-actions">
+                        <button class="btn-action preview-btn">Previsualizar</button>
+                        <a href="Proyectos/Proyecto1 video de componentes de una pc.mp4" download class="btn-action download-btn" title="Descargar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: PARCIALES -->
+        <section id="parciales" class="portfolio-section">
+            <div class="section-header">
+                <h2 class="section-title">Parciales</h2>
+                <p class="section-desc">Exámenes parciales y resoluciones asociadas. Incluye capturas e informes PDF correspondientes a las evaluaciones.</p>
+            </div>
+            
+            <div class="files-grid">
+                <!-- parcial1_Kevin Fuentes .pdf -->
+                <div class="file-card" data-type="pdf" data-path="Parciales/parcial1_Kevin Fuentes .pdf">
+                    <div class="file-icon pdf">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                    </div>
+                    <div class="file-info">
+                        <h3 class="file-name" title="parcial1_Kevin Fuentes .pdf">parcial1_Kevin Fuentes .pdf</h3>
+                        <span class="file-meta">Documento PDF • 4.9 MB</span>
+                    </div>
+                    <div class="file-actions">
+                        <button class="btn-action preview-btn">Previsualizar</button>
+                        <a href="Parciales/parcial1_Kevin Fuentes .pdf" download class="btn-action download-btn" title="Descargar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- parcial2_Kevin Fuentes.pdf -->
+                <div class="file-card" data-type="pdf" data-path="Parciales/parcial2_Kevin Fuentes.pdf">
+                    <div class="file-icon pdf">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                    </div>
+                    <div class="file-info">
+                        <h3 class="file-name" title="parcial2_Kevin Fuentes.pdf">parcial2_Kevin Fuentes.pdf</h3>
+                        <span class="file-meta">Documento PDF • 3.4 MB</span>
+                    </div>
+                    <div class="file-actions">
+                        <button class="btn-action preview-btn">Previsualizar</button>
+                        <a href="Parciales/parcial2_Kevin Fuentes.pdf" download class="btn-action download-btn" title="Descargar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- pa.jpeg -->
+                <div class="file-card" data-type="image" data-path="Parciales/pa.jpeg">
+                    <div class="file-icon image">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                    </div>
+                    <div class="file-info">
+                        <h3 class="file-name" title="pa.jpeg">pa.jpeg</h3>
+                        <span class="file-meta">Imagen JPEG • 102 KB</span>
+                    </div>
+                    <div class="file-actions">
+                        <button class="btn-action preview-btn">Previsualizar</button>
+                        <a href="Parciales/pa.jpeg" download class="btn-action download-btn" title="Descargar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- parcial1.jpeg -->
+                <div class="file-card" data-type="image" data-path="Parciales/parcial1.jpeg">
+                    <div class="file-icon image">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                    </div>
+                    <div class="file-info">
+                        <h3 class="file-name" title="parcial1.jpeg">parcial1.jpeg</h3>
+                        <span class="file-meta">Imagen JPEG • 169 KB</span>
+                    </div>
+                    <div class="file-actions">
+                        <button class="btn-action preview-btn">Previsualizar</button>
+                        <a href="Parciales/parcial1.jpeg" download class="btn-action download-btn" title="Descargar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- parcial1R.jpeg -->
+                <div class="file-card" data-type="image" data-path="Parciales/parcial1R.jpeg">
+                    <div class="file-icon image">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                    </div>
+                    <div class="file-info">
+                        <h3 class="file-name" title="parcial1R.jpeg">parcial1R.jpeg</h3>
+                        <span class="file-meta">Imagen JPEG • 101 KB</span>
+                    </div>
+                    <div class="file-actions">
+                        <button class="btn-action preview-btn">Previsualizar</button>
+                        <a href="Parciales/parcial1R.jpeg" download class="btn-action download-btn" title="Descargar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- parcial1T.jpeg -->
+                <div class="file-card" data-type="image" data-path="Parciales/parcial1T.jpeg">
+                    <div class="file-icon image">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                    </div>
+                    <div class="file-info">
+                        <h3 class="file-name" title="parcial1T.jpeg">parcial1T.jpeg</h3>
+                        <span class="file-meta">Imagen JPEG • 156 KB</span>
+                    </div>
+                    <div class="file-actions">
+                        <button class="btn-action preview-btn">Previsualizar</button>
+                        <a href="Parciales/parcial1T.jpeg" download class="btn-action download-btn" title="Descargar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- parcial1_.jpeg -->
+                <div class="file-card" data-type="image" data-path="Parciales/parcial1_.jpeg">
+                    <div class="file-icon image">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                    </div>
+                    <div class="file-info">
+                        <h3 class="file-name" title="parcial1_.jpeg">parcial1_.jpeg</h3>
+                        <span class="file-meta">Imagen JPEG • 158 KB</span>
+                    </div>
+                    <div class="file-actions">
+                        <button class="btn-action preview-btn">Previsualizar</button>
+                        <a href="Parciales/parcial1_.jpeg" download class="btn-action download-btn" title="Descargar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- parcial1_Thomas.jpeg -->
+                <div class="file-card" data-type="image" data-path="Parciales/parcial1_Thomas.jpeg">
+                    <div class="file-icon image">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                    </div>
+                    <div class="file-info">
+                        <h3 class="file-name" title="parcial1_Thomas.jpeg">parcial1_Thomas.jpeg</h3>
+                        <span class="file-meta">Imagen JPEG • 180 KB</span>
+                    </div>
+                    <div class="file-actions">
+                        <button class="btn-action preview-btn">Previsualizar</button>
+                        <a href="Parciales/parcial1_Thomas.jpeg" download class="btn-action download-btn" title="Descargar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- parcial2R.jpeg -->
+                <div class="file-card" data-type="image" data-path="Parciales/parcial2R.jpeg">
+                    <div class="file-icon image">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                    </div>
+                    <div class="file-info">
+                        <h3 class="file-name" title="parcial2R.jpeg">parcial2R.jpeg</h3>
+                        <span class="file-meta">Imagen JPEG • 140 KB</span>
+                    </div>
+                    <div class="file-actions">
+                        <button class="btn-action preview-btn">Previsualizar</button>
+                        <a href="Parciales/parcial2R.jpeg" download class="btn-action download-btn" title="Descargar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- parcial2_Ruben.jpeg -->
+                <div class="file-card" data-type="image" data-path="Parciales/parcial2_Ruben.jpeg">
+                    <div class="file-icon image">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                    </div>
+                    <div class="file-info">
+                        <h3 class="file-name" title="parcial2_Ruben.jpeg">parcial2_Ruben.jpeg</h3>
+                        <span class="file-meta">Imagen JPEG • 117 KB</span>
+                    </div>
+                    <div class="file-actions">
+                        <button class="btn-action preview-btn">Previsualizar</button>
+                        <a href="Parciales/parcial2_Ruben.jpeg" download class="btn-action download-btn" title="Descargar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5: JIC -->
+        <section id="jic" class="portfolio-section">
+            <div class="section-header">
+                <h2 class="section-title">JIC</h2>
+                <p class="section-desc">Artículos y borradores para la Jornada de Iniciación Científica (JIC), enfocados en investigación y desarrollo tecnológico.</p>
+            </div>
+            
+            <div class="files-grid">
+                <!-- Artículo JIC - Kevin, Thomas, Ruben.pdf -->
+                <div class="file-card" data-type="pdf" data-path="JIC/Artículo JIC - Kevin, Thomas, Ruben.pdf">
+                    <div class="file-icon pdf">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                    </div>
+                    <div class="file-info">
+                        <h3 class="file-name" title="Artículo JIC - Kevin, Thomas, Ruben.pdf">Artículo JIC - Kevin, Thomas, Ruben.pdf</h3>
+                        <span class="file-meta">Documento PDF • 513.5 KB</span>
+                    </div>
+                    <div class="file-actions">
+                        <button class="btn-action preview-btn">Previsualizar</button>
+                        <a href="JIC/Artículo JIC - Kevin, Thomas, Ruben.pdf" download class="btn-action download-btn" title="Descargar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Borrador yarisol.docx -->
+                <div class="file-card" data-type="word" data-path="JIC/Borrador yarisol.docx">
+                    <div class="file-icon word">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="M8 10h2l1 4 1-4h2L12 18h-2Z"/></svg>
+                    </div>
+                    <div class="file-info">
+                        <h3 class="file-name" title="Borrador yarisol.docx">Borrador yarisol.docx</h3>
+                        <span class="file-meta">Documento Word • 134.4 KB</span>
+                    </div>
+                    <div class="file-actions">
+                        <button class="btn-action preview-btn text-muted" disabled title="No disponible para previsualizar">No Disp.</button>
+                        <a href="JIC/Borrador yarisol.docx" download class="btn-action download-btn" title="Descargar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Footer -->
+        <footer class="portfolio-footer">
+            <p>&copy; 2026 • Portafolio de Organización y Arquitectura de Computadoras</p>
+            <p class="footer-uni">Universidad Tecnológica de Panamá</p>
+        </footer>
+
+    </main>
+
+    <!-- PREVIEW MODAL -->
+    <div id="preview-modal" class="modal-overlay">
+        <div class="modal-container">
+            <div class="modal-header">
+                <div class="modal-title-wrapper">
+                    <span class="modal-file-icon"></span>
+                    <h3 id="modal-title" class="modal-title">Nombre del archivo</h3>
+                </div>
+                <button id="modal-close" class="modal-close-btn" title="Cerrar">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                </button>
+            </div>
+            <div id="modal-body" class="modal-body">
+                <!-- Dynamic Content (iframe, video, or img) will go here -->
+            </div>
+            <div class="modal-footer">
+                <a id="modal-download" href="#" download class="btn btn-primary">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                    Descargar Archivo
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
